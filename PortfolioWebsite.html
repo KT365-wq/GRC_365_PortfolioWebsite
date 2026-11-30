@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Portfolio</title>
+<style>
+	@font-face {
+        font-family: LemonSlice;
+        src: url("Lemon Slice.ttf");
+	} @font-face {
+        font-family: OrangeSlice;
+        src: url("Everything Rhymes with Orange.ttf");
+	} body {
+		background: whitesmoke;
+	} #page {
+		width: 928px;
+		height: 1335px;
+		background: white;
+		margin: 0 auto;
+		//padding: 48px;
+		boarder: 1px solid darkgrey;
+		box-shadow: 2px 3px 6px darkgrey;
+	}  ul {
+		width: 800px;
+		height: 50px;
+		// background: lightblue;
+		margin: 36px auto;
+		display: grid;
+		grid-template: auto / repeat(6,auto);
+	} li {
+		list-style: none;
+		font: 12pt/3em Helvetica, Arial, sans-serif;
+		text-align: center;
+		background: #e5d8b6;
+		border-radius: 12px;
+		margin: 3px;
+	} a {
+		text-decoration: none;
+		color: black;
+	} a li:hover {
+		background: #d9b6df;
+		transition: background 1s;
+	} h1 {
+		font: 30pt/1em LemonSlice;
+		text-align: center;
+	} h2 {
+		font: 15pt/0.5em OrangeSlice;
+		text-align: center;
+	}#banner {
+		width: 100%
+    } #textbox {
+        width: 800px;
+        height: 700px;
+        margin: 0 auto;
+        background: white;
+        box-shadow: 2px 3px 6px gainsboro;
+        border: 5px;
+	    border-radius: 35px;
+		flex-wrap: wrap;
+		align-content: flex-start;
+		display: flex;
+		justify-content: center;
+	} .thumb{
+		width: 175px;
+	} figure{
+		//background: cyan;
+		width: 175px;
+	} figcaption {
+		text-align: center;
+		font-family: OrangeSlice;
+		font-size: 12pt;
+	} #draggable{
+		width: 95px;
+		float: right;
+		margin: 0px 50px 0px 0px;
+	}p{
+		text-align: right;
+		Font: 13pt OrangeSlice;
+	}
+	</style>
+	</head>
+
+<body>
+	<div id="page">
+	<img id="banner" src="hello banner  offical.jpg" />
+		<ul>
+		<a href="Video"><li>Home</li></a>
+			<li>Portolio</li>
+			<a href="Video"><li>Video</li></a>
+			<a href="Grid"><li>Grid</li></a>
+			<a href="Animation"><li>Animation</li></a>
+			<a href="Portolio"><li>Table</li></a>
+		</ul>
+		<h1> Portfolio </h1>
+	<h2> All art is by Kaileigh</h2>
+		
+	<div id="textbox">
+	<figure>
+		<a href="The moon playing with the Stars.jpg" />
+			<img class="thumb" src="The moon playing with the Stars thumbnail.jpg" /></a>
+			<figcaption>The Moon playing with the Stars</figcaption>
+		</figure>
+	<figure>
+		<a href="2025 year of the snake.jpg" />
+			<img class="thumb" src="2025 year of the snake thumbnail.jpg" /></a>
+			<figcaption>Year of the Snake</figcaption>
+		</figure>
+	<figure>
+		<a href="starfox.jpg" />
+			<img class="thumb" src="starfox thumbnail.jpg" /></a>
+			<figcaption>Star Fox</figcaption>
+		</figure>
+	<figure>
+		<a href="technoblade 27th birthday final.jpg" />
+			<img class="thumb" src="technoblade 27th birthday final thumbnail.jpg" /></a>
+			<figcaption>Technoblade 27th Birthday Drawing</figcaption>
+		</figure>
+	<figure>
+		<a href="David.jpg" />
+			<img class="thumb" src="David thumbnail.jpg" /></a>
+			<figcaption>David</figcaption>
+		</figure>
+	</div>
+	
+	<br/> <br/>
+	<img id="draggable" src="stars.png"/>
+	
+		<p> Drag the stars on the <br/> best drawing!</p>
+	</div>
+	 
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+ <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+ <script>
+ $( function() {
+   $( "#draggable" ).draggable();
+ } );
+ </script>
+
+</body>
+</html>
